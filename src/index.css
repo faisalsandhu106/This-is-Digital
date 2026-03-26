@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+*{
+    list-style: none;
+    font-family: "Roboto", sans-serif;
+}
+
+::selection{
+    color: #00EB8F;
+    background-color: #E6FDF4;
+}
+
+section{
+    overflow: hidden;
+}
+
+/*--------------------UnderLine-Aimation------------------------*/
+
+#underLine-animation{
+    position: relative;
+}
+
+#underLine-animation::after{
+    position: absolute;
+    content: '';
+    top: 100%;
+    left: 0;
+    width: 0%;
+    height: 15%;
+    background-color: #00EB8F;
+    transition: 0.27s all ease;   
+}
+
+#underLine-animation:hover::after{
+    width: 100%;
+}
+
+/*--------------------UnderLine-Aimation------------------------*/
+
+#button-animation{
+    position: relative;
+    overflow: hidden;
+}
+
+#button-animation::after{
+    position: absolute;
+    content: '';
+    top: 0%;
+    left: 0;
+    z-index: 1;
+    width: 0%;
+    height: 100%;
+    background-color: #11EC96;
+    transition: 0.35s all ease;   
+}
+
+#button-animation:hover::after{
+    width: 100%;
+}
+
+#button-animation:hover{
+    color: aliceblue;
+}
