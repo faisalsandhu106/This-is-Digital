@@ -24,7 +24,7 @@ function App() {
           <Route path="/servicePage" element={<ServicesPage />} />
           <Route path="/workPage" element={<WorkPage />} />
           <Route path="/culturePage" element={<CulturePage />} />
-          <Route path="/careersPage" element={<CareersPage />} />
+          {/* <Route path="/careersPage" element={<CareersPage />} /> */}
           <Route path="/contactPage" element={<ContactPage />} />
         </Routes>
         <Footer />
